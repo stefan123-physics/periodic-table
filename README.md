@@ -1,6 +1,6 @@
 # Interactive Periodic Table 🧪
 
-**🌐 Live Demo: [https://periotic-table.vercel.app/](https://periotic-table.vercel.app/)**
+**🌐 Live Demo: [https://periodic-table-eight-swart.vercel.app/](https://periodic-table-eight-swart.vercel.app/)**
 
 A comprehensive interactive periodic table application with detailed element information and dark/light mode support. Explore the elements like never before!
 
