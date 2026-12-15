@@ -8,6 +8,7 @@ import { elements, getElementByAtomicNumber } from './data/elements';
 import { Table } from 'lucide-react';
 import { ThemeProvider } from './contexts/ThemeContext';
 import { ThemeToggle } from './components/ThemeToggle';
+import { Footer } from './components/Footer';
 import './App.css';
 
 function App() {
@@ -24,7 +25,7 @@ useEffect(() => {
   return (
     <ThemeProvider>
       <Router>
-        <div className="min-h-screen bg-slate-50 dark:bg-slate-900 transition-colors duration-200">
+        <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-900 transition-colors duration-200">
           <header className="bg-white dark:bg-slate-800 shadow-sm">
             <div className="container mx-auto px-3 py-3 sm:px-4 sm:py-4">
               <div className="flex flex-row justify-between items-center gap-3">
@@ -50,12 +51,13 @@ useEffect(() => {
             </div>
           </header>
         
-        <main className="py-4 sm:py-6">
+        <main className="flex-1 py-4 sm:py-6">
           <Routes>
             <Route path="/" element={<PeriodicTable elements={elements} />} />
             <Route path="/element/:atomicNumber" element={<ElementDetail getElementByAtomicNumber={getElementByAtomicNumber} />} />
           </Routes>
         </main>
+        <Footer />
       </div>
     </Router>
   </ThemeProvider>
