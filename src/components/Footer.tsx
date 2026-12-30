@@ -1,3 +1,7 @@
+import { Globe } from 'lucide-react';
+
+const WEBSITE_URL = 'https://stefan.gift';
+
 const socials = [
   {
     name: 'LinkedIn',
@@ -21,9 +25,27 @@ export function Footer() {
     <footer className="bg-white dark:bg-slate-800 border-t border-slate-200 dark:border-slate-700">
       <div className="container mx-auto px-3 py-4 sm:px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
         <p className="text-sm text-slate-500 dark:text-slate-400">
-          © {new Date().getFullYear()} Stefan Raimon Baudoin
+          © {new Date().getFullYear()}{' '}
+          <a
+            href={WEBSITE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium underline underline-offset-2 hover:text-slate-900 dark:hover:text-white transition-colors"
+          >
+            Stefan Raimon Baudoin
+          </a>
         </p>
         <div className="flex items-center gap-4">
+          <a
+            href={WEBSITE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Website: stefan.gift"
+            title="Website: stefan.gift"
+            className="text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors"
+          >
+            <Globe className="h-5 w-5" aria-hidden="true" />
+          </a>
           {socials.map(({ name, href, path }) => (
             <a
               key={name}
