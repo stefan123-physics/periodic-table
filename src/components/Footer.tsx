@@ -34,6 +34,15 @@ export function Footer() {
           >
             Stefan Raimon Baudoin
           </a>
+          {' · '}
+          <a
+            href={`${WEBSITE_URL}/sites/periodic-table/privacy/`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-2 hover:text-slate-900 dark:hover:text-white transition-colors"
+          >
+            Privacy policy
+          </a>
         </p>
         <div className="flex items-center gap-4">
           <a
